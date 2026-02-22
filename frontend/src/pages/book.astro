@@ -1,0 +1,596 @@
+---
+import Layout from "../layouts/Layout.astro"
+---
+
+<Layout>
+    <!-- Top Navigation Bar -->
+    <header
+      class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 gap-8">
+          <!-- Logo -->
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-3xl"
+              >auto_stories</span
+            >
+            <h1
+              class="text-xl font-bold tracking-tight text-slate-900 dark:text-white"
+            >
+              Literary Haven
+            </h1>
+          </div>
+          <!-- Search -->
+          <div class="hidden md:flex flex-1 max-w-md">
+            <div class="relative w-full">
+              <span
+                class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
+                >search</span
+              >
+              <input
+                class="w-full pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary text-sm"
+                placeholder="Search for books, authors, or ISBNs..."
+                type="text"
+              />
+            </div>
+          </div>
+          <!-- Navigation Links -->
+          <nav class="hidden lg:flex items-center gap-6">
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#">Books</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#">Genres</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#">New Releases</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#">Authors</a
+            >
+          </nav>
+          <!-- Utilities -->
+          <div class="flex items-center gap-2 md:gap-4">
+            <button
+              class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
+            >
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <button
+              class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors relative"
+            >
+              <span class="material-symbols-outlined">shopping_cart</span>
+              <span
+                class="absolute top-1 right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center"
+                >2</span
+              >
+            </button>
+            <button
+              class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
+            >
+              <span class="material-symbols-outlined">account_circle</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+      <!-- Breadcrumbs -->
+      <nav
+        class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400 mb-8"
+      >
+        <a class="hover:text-primary transition-colors" href="#">Home</a>
+        <span class="material-symbols-outlined text-xs">chevron_right</span>
+        <a class="hover:text-primary transition-colors" href="#">Fiction</a>
+        <span class="material-symbols-outlined text-xs">chevron_right</span>
+        <span class="text-slate-900 dark:text-slate-100 font-medium"
+          >Contemporary Fiction</span
+        >
+      </nav>
+      <!-- Product Hero Section -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 mb-20">
+        <!-- Left: Book Image -->
+        <div class="flex flex-col gap-4">
+          <div
+            class="aspect-[3/4] bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-2xl ring-1 ring-slate-200 dark:ring-slate-700"
+          >
+            <img
+              alt="The Midnight Library Book Cover"
+              class="w-full h-full object-cover"
+              data-alt="Modern minimalist blue and white book cover design"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzbqSWpezkVoORB7Ky8TA3bw-qtOm0Be7VEzZITr9uChXfJvDXnkaL9sqQ5iQc535yK1JkkLKCAU9Q6nK4xbcWWVqG2pshudubamSrvlgY911HsF7xm_0uga_5mikJzgk-viPXuDwVeyyBSJvF1Bzz5pwTNCJxy-znQBu9bUDprRY9i3ErMyYNQ1sQKnlwWBP-4q5ebbXrkhmtrIjAELvXIprIKlOdpQ7294MG4uYvcDchRm-5ZQ66aS_rBKx_kh_9nwAvW0VM6D5p"
+            />
+          </div>
+          <div class="grid grid-cols-4 gap-2">
+            <button
+              class="aspect-square rounded-lg border-2 border-primary overflow-hidden"
+            >
+              <img
+                alt="Cover View"
+                class="w-full h-full object-cover"
+                data-alt="Close up of book title texture"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJaLIm5lymq4iRxn7xhsNzOlc_hpUx9VbAX9aUbLA6mS9Vnu3Qb09fzQNrZ4SkW4ghRud2LJ8OR-oxaeIRX9GKgOvW6z3uNTn-3j2aFhlJtmXnF9oT9P6I2xTNFjUzO-dlCHG0bTprlS_I-1xyF8e-BxzHayGQ0NWP5Zsb0OnWIDD6GfclMWLcFYV42F3qQqS0dfXjk8ODU5yo-QRkNnog3OGUALbpehHJJLBsklTPkW-eWJC6i4jR2Nzn9dH-lo-BhplSo7-eyrT9"
+              />
+            </button>
+            <button
+              class="aspect-square rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden hover:border-primary transition-colors"
+            >
+              <img
+                alt="Inside View"
+                class="w-full h-full object-cover"
+                data-alt="Open book showing paper texture and text"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO6ZqukqW6mIxXN8stYqcqUwQEquIn3Z_bQjTHdnV1Ur2oKERVSORKZQSdQzCU1i0ynNri8QSj91jZUncZgE_XM0KbK8gKYYKYdRDbDGncMtfCWxtGtBiplFGm8QiupH3Oecvc1rW83FB0gc60BipV8kyDOfg5FhmorSXZx6KeqSVB2vVbYdRH6gPJpX2s90r-wzSe-UYzFT165wFb-bxDdBD7tujgPr02ZAYipKJX5oMTPoDOAsMBLD9WXNvocSbzpg8SDDYXa2v_"
+              />
+            </button>
+            <button
+              class="aspect-square rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden hover:border-primary transition-colors"
+            >
+              <img
+                alt="Spine View"
+                class="w-full h-full object-cover"
+                data-alt="Book spine on a library shelf"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK2gqk3W4NzGRjjj7uGMpZzlTD-uU2IERDaE3gw5YM3Q384naARq_ZXN-LiXyFRxba_cFG8kzyBY_C1JAUTi77PUrmvdej01ZMIEOJxEWJ5costr0BM_NzTF9cAzJtAD8wcKt_AXOZeQiFyGcmnM4TV5U08JqKlvPCmSIv0OcYVojtGNas3Lz2V82XjBRfszPUoxaWD6W4nktXcdUkjC1JfGK_IlWAodlmLeP0dio2z4BD0Z6HES98GjRQJIWn55Pa5lVZr7fV6rF-"
+              />
+            </button>
+            <button
+              class="aspect-square rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden hover:border-primary transition-colors"
+            >
+              <img
+                alt="Back View"
+                class="w-full h-full object-cover"
+                data-alt="Back cover of a hardcover book"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFnex-bGkVdmt_SdrcXcqJGG0Lnzji9V18rX5XqS9BTC5Fgfyr8bsnvV14-85GPSd_87UYveZlE5LzC-USQsWuSRN5xj3UNjNsoNLv1whcotlTTdcgEcf7c2_A2alwJ5HT_hcBYnUR30UhC9AG7PUUuScr3_yu1F18VAGS1tdnXtpl7Wh9uvaga5umfoYunEIUCLQbt4s1PlBq3tVLQ4iualZ-HKs8MOfo7EGVbIuhQSliNGWjaU0TF9WRTF92Z2BBFo0pgzvL4AgL"
+              />
+            </button>
+          </div>
+        </div>
+        <!-- Right: Book Details -->
+        <div class="flex flex-col">
+          <div class="mb-2">
+            <span
+              class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest rounded-full"
+              >Bestseller</span
+            >
+          </div>
+          <h1
+            class="text-4xl md:text-5xl font-black text-slate-900 dark:text-white leading-tight mb-2"
+          >
+            The Midnight Library
+          </h1>
+          <p class="text-xl text-slate-600 dark:text-slate-400 mb-6 italic">
+            by <a
+              class="text-primary hover:underline decoration-primary/30"
+              href="#">Matt Haig</a>
+          </p>
+          <div class="flex items-center gap-4 mb-8">
+            <div class="flex text-amber-400">
+              <span class="material-symbols-outlined fill-icon">star</span>
+              <span class="material-symbols-outlined fill-icon">star</span>
+              <span class="material-symbols-outlined fill-icon">star</span>
+              <span class="material-symbols-outlined fill-icon">star</span>
+              <span class="material-symbols-outlined">star_half</span>
+            </div>
+            <span class="text-slate-900 dark:text-white font-bold">4.8</span>
+            <span class="text-slate-500">|</span>
+            <a
+              class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary underline"
+              href="#">15,420 Reviews</a
+            >
+          </div>
+          <div class="flex items-baseline gap-4 mb-8">
+            <span class="text-3xl font-bold text-slate-900 dark:text-white"
+              >$18.00</span
+            >
+            <span class="text-slate-400 line-through text-lg">$26.00</span>
+            <span
+              class="text-emerald-600 text-sm font-bold bg-emerald-50 dark:bg-emerald-900/20 px-2 py-0.5 rounded"
+              >Save 30%</span
+            >
+          </div>
+          <div class="space-y-6 mb-10">
+            <div class="flex flex-col gap-3">
+              <label
+                class="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider"
+                >Format</label
+              >
+              <div class="flex flex-wrap gap-2">
+                <button
+                  class="px-4 py-2 border-2 border-primary bg-primary/5 rounded-lg text-primary font-bold transition-all"
+                  >Hardcover</button
+                >
+                <button
+                  class="px-4 py-2 border border-slate-200 dark:border-slate-700 rounded-lg hover:border-slate-400 dark:hover:border-slate-500 transition-all"
+                  >Paperback</button
+                >
+                <button
+                  class="px-4 py-2 border border-slate-200 dark:border-slate-700 rounded-lg hover:border-slate-400 dark:hover:border-slate-500 transition-all"
+                  >Kindle</button
+                >
+                <button
+                  class="px-4 py-2 border border-slate-200 dark:border-slate-700 rounded-lg hover:border-slate-400 dark:hover:border-slate-500 transition-all"
+                  >Audiobook</button
+                >
+              </div>
+            </div>
+            <div class="flex items-center gap-4 pt-4">
+              <div
+                class="flex items-center border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-800"
+              >
+                <button class="p-3 hover:text-primary transition-colors"
+                  ><span class="material-symbols-outlined">remove</span></button
+                >
+                <input
+                  class="w-12 text-center border-none focus:ring-0 bg-transparent font-bold"
+                  type="number"
+                  value="1"
+                />
+                <button class="p-3 hover:text-primary transition-colors"
+                  ><span class="material-symbols-outlined">add</span></button
+                >
+              </div>
+              <button
+                class="flex-1 bg-primary hover:bg-primary/90 text-white font-bold py-3 px-8 rounded-lg transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2"
+              >
+                <span class="material-symbols-outlined">shopping_cart</span>
+                Add to Cart
+              </button>
+            </div>
+          </div>
+          <!-- Fast Info -->
+          <div
+            class="grid grid-cols-2 gap-4 py-6 border-t border-slate-200 dark:border-slate-800"
+          >
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary"
+                >local_shipping</span
+              >
+              <div class="text-sm">
+                <p class="font-bold">Free Shipping</p>
+                <p class="text-slate-500">On orders over $35</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary"
+                >verified_user</span
+              >
+              <div class="text-sm">
+                <p class="font-bold">Secure Order</p>
+                <p class="text-slate-500">100% money back guarantee</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Details Section -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+        <div class="lg:col-span-2 space-y-12">
+          <!-- Synopsis -->
+          <section>
+            <h2
+              class="text-2xl font-bold mb-6 text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2 inline-block"
+            >
+              Synopsis
+            </h2>
+            <div
+              class="prose prose-slate dark:prose-invert max-w-none text-lg leading-relaxed text-slate-700 dark:text-slate-300"
+            >
+              <p class="mb-4">
+                Somewhere out beyond the edge of the universe there is a library
+                that contains an infinite number of books, each one the story of
+                another reality. One tells the story of your life as it is,
+                along with another book for the other life you could have lived
+                if you had made a different choice at any point in your life.
+                While we all wonder how our lives might have been, what if you
+                had the chance to go to the library and see for yourself? Would
+                any of these other lives truly be better?
+              </p>
+              <p class="mb-4">
+                In <i>The Midnight Library</i>, Matt Haig's enchanting
+                blockbuster novel, Nora Seed finds herself faced with this
+                decision. Faced with the possibility of changing her life for a
+                new one, following a different career, undoing old breakups,
+                realizing her dreams of becoming a glaciologist; she must search
+                within herself as she travels through the Midnight Library to
+                decide what is truly fulfilling in life, and what makes it worth
+                living in the first place.
+              </p>
+            </div>
+          </section>
+          <!-- Reviews Preview -->
+          <section>
+            <h2
+              class="text-2xl font-bold mb-6 text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2 inline-block"
+            >
+              Customer Reviews
+            </h2>
+            <div class="flex flex-col md:flex-row gap-8 items-start mb-8">
+              <div
+                class="bg-white dark:bg-slate-800 p-6 rounded-xl border border-slate-200 dark:border-slate-700 text-center min-w-[200px]"
+              >
+                <p
+                  class="text-5xl font-black text-slate-900 dark:text-white mb-2"
+                >
+                  4.8
+                </p>
+                <div class="flex justify-center text-amber-400 mb-1">
+                  <span class="material-symbols-outlined fill-icon">star</span>
+                  <span class="material-symbols-outlined fill-icon">star</span>
+                  <span class="material-symbols-outlined fill-icon">star</span>
+                  <span class="material-symbols-outlined fill-icon">star</span>
+                  <span class="material-symbols-outlined fill-icon">star</span>
+                </div>
+                <p class="text-sm text-slate-500">15.4k Global Ratings</p>
+              </div>
+              <div class="flex-1 w-full space-y-3">
+                <div class="flex items-center gap-4">
+                  <span class="text-sm font-medium w-12">5 star</span>
+                  <div
+                    class="flex-1 h-3 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden"
+                  >
+                    <div class="bg-primary h-full" style="width: 82%"></div>
+                  </div>
+                  <span class="text-sm text-slate-500 w-12 text-right">82%</span
+                  >
+                </div>
+                <div class="flex items-center gap-4">
+                  <span class="text-sm font-medium w-12">4 star</span>
+                  <div
+                    class="flex-1 h-3 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden"
+                  >
+                    <div class="bg-primary h-full" style="width: 12%"></div>
+                  </div>
+                  <span class="text-sm text-slate-500 w-12 text-right">12%</span
+                  >
+                </div>
+                <div class="flex items-center gap-4">
+                  <span class="text-sm font-medium w-12">3 star</span>
+                  <div
+                    class="flex-1 h-3 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden"
+                  >
+                    <div class="bg-primary h-full" style="width: 3%"></div>
+                  </div>
+                  <span class="text-sm text-slate-500 w-12 text-right">3%</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <span class="text-sm font-medium w-12">2 star</span>
+                  <div
+                    class="flex-1 h-3 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden"
+                  >
+                    <div class="bg-primary h-full" style="width: 2%"></div>
+                  </div>
+                  <span class="text-sm text-slate-500 w-12 text-right">2%</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <span class="text-sm font-medium w-12">1 star</span>
+                  <div
+                    class="flex-1 h-3 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden"
+                  >
+                    <div class="bg-primary h-full" style="width: 1%"></div>
+                  </div>
+                  <span class="text-sm text-slate-500 w-12 text-right">1%</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <!-- Right Sidebar: Product Specifications -->
+        <aside>
+          <div
+            class="bg-white dark:bg-slate-800 rounded-xl p-8 border border-slate-200 dark:border-slate-700 sticky top-24 shadow-sm"
+          >
+            <h2 class="text-xl font-bold mb-6 text-slate-900 dark:text-white">
+              Product Details
+            </h2>
+            <dl class="space-y-4">
+              <div
+                class="flex flex-col border-b border-slate-100 dark:border-slate-700 pb-3"
+              >
+                <dt
+                  class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1"
+                >
+                  ISBN-13
+                </dt>
+                <dd class="text-slate-900 dark:text-white font-medium">
+                  978-0525559474
+                </dd>
+              </div>
+              <div
+                class="flex flex-col border-b border-slate-100 dark:border-slate-700 pb-3"
+              >
+                <dt
+                  class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1"
+                >
+                  Print Length
+                </dt>
+                <dd class="text-slate-900 dark:text-white font-medium">
+                  304 pages
+                </dd>
+              </div>
+              <div
+                class="flex flex-col border-b border-slate-100 dark:border-slate-700 pb-3"
+              >
+                <dt
+                  class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1"
+                >
+                  Publisher
+                </dt>
+                <dd class="text-slate-900 dark:text-white font-medium">
+                  Viking
+                </dd>
+              </div>
+              <div
+                class="flex flex-col border-b border-slate-100 dark:border-slate-700 pb-3"
+              >
+                <dt
+                  class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1"
+                >
+                  Publication Date
+                </dt>
+                <dd class="text-slate-900 dark:text-white font-medium">
+                  September 29, 2020
+                </dd>
+              </div>
+              <div
+                class="flex flex-col border-b border-slate-100 dark:border-slate-700 pb-3"
+              >
+                <dt
+                  class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1"
+                >
+                  Language
+                </dt>
+                <dd class="text-slate-900 dark:text-white font-medium">
+                  English
+                </dd>
+              </div>
+              <div class="flex flex-col">
+                <dt
+                  class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1"
+                >
+                  Dimensions
+                </dt>
+                <dd class="text-slate-900 dark:text-white font-medium">
+                  5.75 x 1.1 x 8.5 inches
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 pt-16 pb-8"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12"
+        >
+          <!-- Branding -->
+          <div class="space-y-4">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary text-2xl"
+                >auto_stories</span
+              >
+              <h2 class="text-lg font-bold text-slate-900 dark:text-white">
+                Literary Haven
+              </h2>
+            </div>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed"
+            >
+              Curating the world's most thought-provoking literature since 2024.
+              Your quiet sanctuary for the written word.
+            </p>
+            <div class="flex gap-4">
+              <a
+                class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                href="#"
+              >
+                <span class="material-symbols-outlined text-sm"
+                  >alternate_email</span
+                >
+              </a>
+              <a
+                class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                href="#"
+              >
+                <span class="material-symbols-outlined text-sm">public</span>
+              </a>
+            </div>
+          </div>
+          <!-- Quick Links -->
+          <div>
+            <h3
+              class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-wider text-xs"
+            >
+              Explore
+            </h3>
+            <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Popular Categories</a>
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Author Interviews</a>
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Reading Lists</a>
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Literary Events</a>
+              </li>
+            </ul>
+          </div>
+          <!-- Customer Care -->
+          <div>
+            <h3
+              class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-wider text-xs"
+            >
+              Support
+            </h3>
+            <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Shipping Information</a>
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Returns &amp; Exchanges</a>
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Book Club Services</a>
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Gift Cards</a>
+              </li>
+            </ul>
+          </div>
+          <!-- Newsletter -->
+          <div>
+            <h3
+              class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-wider text-xs"
+            >
+              Newsletter
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+              Subscribe for exclusive book recommendations and first access to
+              new releases.
+            </p>
+            <form class="flex flex-col gap-2">
+              <input
+                class="px-4 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 border-none focus:ring-2 focus:ring-primary text-sm"
+                placeholder="Your email address"
+                type="email"
+              />
+              <button
+                class="bg-primary text-white font-bold py-2 rounded-lg text-sm hover:bg-primary/90 transition-colors"
+                >Subscribe</button
+              >
+            </form>
+          </div>
+        </div>
+        <div
+          class="pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500"
+        >
+          <p>© 2024 Literary Haven. All rights reserved.</p>
+          <div class="flex gap-6">
+            <a class="hover:text-slate-900 dark:hover:text-white" href="#"
+              >Privacy Policy</a
+            >
+            <a class="hover:text-slate-900 dark:hover:text-white" href="#"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+</Layout>

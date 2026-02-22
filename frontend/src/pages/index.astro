@@ -1,0 +1,337 @@
+---
+import Footer from "../components/Footer.astro";
+import Layout from "../layouts/Layout.astro";
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout>
+
+
+      <!-- Top Navigation Bar -->
+      <header
+        class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex justify-between items-center h-20">
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >menu_book</span
+              >
+              <h1
+                class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white"
+              >
+                Literary Haven
+              </h1>
+            </div>
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8">
+              <a
+                class="text-sm font-medium hover:text-primary transition-colors"
+                href="#">Genres</a
+              >
+              <a
+                class="text-sm font-medium hover:text-primary transition-colors"
+                href="#">Best Sellers</a
+              >
+              <a
+                class="text-sm font-medium hover:text-primary transition-colors"
+                href="#">About</a
+              >
+            </nav>
+            <!-- Search & Actions -->
+            <div class="flex items-center gap-4 flex-1 max-w-md ml-8">
+              <div class="relative w-full group">
+                <span
+                  class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors"
+                  >search</span
+                >
+                <input
+                  class="w-full bg-slate-100 dark:bg-slate-800 border-none rounded-lg py-2 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary transition-all"
+                  placeholder="Search by title, author, or ISBN..."
+                  type="text"
+                />
+              </div>
+              <button
+                class="relative p-2 text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">shopping_cart</span>
+                <span
+                  class="absolute top-0 right-0 bg-primary text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full ring-2 ring-white dark:ring-background-dark"
+                  >0</span
+                >
+              </button>
+              <div
+                class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden border-2 border-transparent hover:border-primary transition-all cursor-pointer"
+              >
+                <img
+                  class="w-full h-full object-cover"
+                  data-alt="User profile avatar portrait"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2KxwsjsrA8KezjpdyekyRvZSbGtbKzyGGy_KMEyS0v7ot1f4au8z5uXw7YX7IcfrikA6SLzbGovkyNVcnHkJITKCmqnjQvXM9AqgtJzLFbl4AyoI5R1_6s00i9b9JqXCp1K6ghEuMoURU7SjtQpOL4TbDb6Rpvg4DdmZ-jN5vLrk12fa1SG1j3CCT0Md0LPQBD7ypC7sLF1iTVJLMIMShO3Tdu-BwcNuttAwzn0uC1z5v1aRohu1LucsOeBxdG97f3elN3wz3f_LT"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Hero Section -->
+        <section
+          class="relative rounded-xl overflow-hidden mb-16 bg-slate-900 text-white"
+        >
+          <div class="grid lg:grid-cols-2 gap-0 items-center">
+            <div class="p-8 md:p-16 z-10">
+              <span
+                class="inline-block px-3 py-1 bg-primary text-xs font-bold tracking-widest uppercase rounded-full mb-6"
+                >Book of the Month</span
+              >
+              <h2 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                Discover Your Next Great Story
+              </h2>
+              <p class="text-lg text-slate-300 mb-8 max-w-lg leading-relaxed">
+                Featured: <span class="text-white italic"
+                  >The Midnight Library</span
+                > by Matt Haig. A dazzling novel about all the choices that go into
+                a life well lived.
+              </p>
+              <div class="flex gap-4">
+                <button
+                  class="bg-primary hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-lg transition-all flex items-center gap-2"
+                >
+                  Shop Now <span class="material-symbols-outlined"
+                    >arrow_forward</span
+                  >
+                </button>
+                <button
+                  class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-bold py-4 px-8 rounded-lg transition-all"
+                >
+                  Learn More
+                </button>
+              </div>
+            </div>
+            <div class="relative h-full">
+              <img
+                class="absolute inset-0 w-full h-full object-cover opacity-80"
+                data-alt="A person reading The Midnight Library book in a cozy library setting"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8oHZNrCgbbpKf_CIgi_Hr8BYqoNw4vP0LhhT6uuovtMFX6IGBqAbnj8gXuQ3JoXu-RhLrTFCngeNPZDFHvxRQ1gpD2B3kM6iw_I1PAk_AKgTfMGoe4358oeit7lgKpvgF1QgQm-0Nxm5aYwEXiQALZl80_pEyhfXLhexSIo52Ss8eNJakiWFL1w9zRKCuWdYvKbkHBr0YoUjn1i_tmXVQX7nyYTWffVHVyWT0c-urBFW_-jdp9SWtSGAnnYxVy5xNHDsiHlxQHckL"
+              />
+              <div
+                class="absolute inset-0 from-slate-900 via-slate-900/40 to-transparent lg:hidden"
+              >
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- New Arrivals Section -->
+        <section class="mb-16">
+          <div class="flex justify-between items-end mb-8">
+            <div>
+              <h3 class="text-3xl font-bold text-slate-900 dark:text-white">
+                New Arrivals
+              </h3>
+              <p class="text-slate-500 dark:text-slate-400 mt-1">
+                Explore the latest additions to our curated shelves.
+              </p>
+            </div>
+            <a
+              class="text-primary font-bold flex items-center gap-1 hover:underline"
+              href="#"
+            >
+              View All <span class="material-symbols-outlined text-sm"
+                >open_in_new</span
+              >
+            </a>
+          </div>
+          <!-- Book Grid -->
+          <div
+            class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8"
+          >
+            <!-- Book Card 1 -->
+            <div class="group flex flex-col gap-3">
+              <div
+                class="relative rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-300 bg-slate-200 dark:bg-slate-800"
+              >
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="A vintage looking green book cover with gold lettering"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlZFiZmbmP5_AUDFC1PA4U9BKiG_LvZg_oPN2Ofxo5o9aVZCbvUjWWgcw2fJ7aFXaY03r8QMp9jsL-68BsDwoDomu9MytoMRFNzoLDAw51zIwW2vygQZ4QnT1i7t1oQFDG45aChbKb44cym5za_dTN536iKDCLmuVsr0R4BJg1uQrw35OpF43mujWRa48-fu8phcBSFWWhWF-vs0aRG7tx9TgljQr6ubCmK04zs7ru9tipD9cpD29kyyw35s6xAv2LEYyySU2isdVA"
+                />
+                <button
+                  class="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-12 group-hover:translate-y-0 bg-white text-primary font-bold py-2 px-4 rounded-full shadow-lg transition-all duration-300 flex items-center gap-2 hover:bg-primary hover:text-white"
+                >
+                  <span class="material-symbols-outlined text-sm"
+                    >shopping_basket</span
+                  > Add
+                </button>
+              </div>
+              <div>
+                <h4
+                  class="font-bold text-lg leading-tight group-hover:text-primary transition-colors"
+                >
+                  The Midnight Library
+                </h4>
+                <p class="text-sm text-slate-500 dark:text-slate-400">
+                  Matt Haig
+                </p>
+                <p class="text-primary font-bold mt-1">$18.00</p>
+              </div>
+            </div>
+            <!-- Book Card 2 -->
+            <div class="group flex flex-col gap-3">
+              <div
+                class="relative  rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-300 bg-slate-200 dark:bg-slate-800"
+              >
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Blue book cover with illustration of a lighthouse"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_Xd_cF0XXGioYQPK-gKY0kfC4e-OiGlXYlZh-kFvvSPyAOqDYac6ErxMhVlRM9Mdcn1Km8ahyV0epkz4kpRo-4T3mM-RVE03mdQhU8NgbWUA5E-xoHSbxyjMeknBSPnuWjTBvEDeF1GyDW-bYBi7i3GqpxFs9X-1um18voZqS6J03GcJOm_Jn_i8RJhmt4OtKNfDNDccMsDDU8ozf4PEg3nudCs4LYGvxMjhL_IkKHdsPbAFBC7bvs86GGY3C-MQTD1W56Uybm8Ba"
+                />
+                <button
+                  class="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-12 group-hover:translate-y-0 bg-white text-primary font-bold py-2 px-4 rounded-full shadow-lg transition-all duration-300 flex items-center gap-2 hover:bg-primary hover:text-white"
+                >
+                  <span class="material-symbols-outlined text-sm"
+                    >shopping_basket</span
+                  > Add
+                </button>
+              </div>
+              <div>
+                <h4
+                  class="font-bold text-lg leading-tight group-hover:text-primary transition-colors"
+                >
+                  Cloud Cuckoo Land
+                </h4>
+                <p class="text-sm text-slate-500 dark:text-slate-400">
+                  Anthony Doerr
+                </p>
+                <p class="text-primary font-bold mt-1">$20.00</p>
+              </div>
+            </div>
+            <!-- Book Card 3 -->
+            <div class="group flex flex-col gap-3">
+              <div
+                class="relative rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-300 bg-slate-200 dark:bg-slate-800"
+              >
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Science fiction book cover showing a spaceship over Mars"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3VtjCQakY7-KU7BALGc0A7j11WB208G5iHJXudw-VM-dKwIDPampcTAVudmBFFgWzpWVxOlYKivxlXtrFVFdBjEq1yYyGci3f5BEl7f-S09QRV_CiwVnoYuupuv1ZOF_H0Y2gIJiGUyLMVmYRjB4apBiF6xnpqagiJQPN9O2ysF533ztLFLGCXcrv_rc_UrVzGqAZWPvbKD7r8YAX52hqKdAlziVTb6XF1lN4vSip-DCZ4Fv0NKX0R1XnHPcmU955-cI3z_IK-xj5"
+                />
+                <button
+                  class="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-12 group-hover:translate-y-0 bg-white text-primary font-bold py-2 px-4 rounded-full shadow-lg transition-all duration-300 flex items-center gap-2 hover:bg-primary hover:text-white"
+                >
+                  <span class="material-symbols-outlined text-sm"
+                    >shopping_basket</span
+                  > Add
+                </button>
+              </div>
+              <div>
+                <h4
+                  class="font-bold text-lg leading-tight group-hover:text-primary transition-colors"
+                >
+                  Project Hail Mary
+                </h4>
+                <p class="text-sm text-slate-500 dark:text-slate-400">
+                  Andy Weir
+                </p>
+                <p class="text-primary font-bold mt-1">$17.50</p>
+              </div>
+            </div>
+            <!-- Book Card 4 -->
+            <div class="group flex flex-col gap-3">
+              <div
+                class="relative rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-300 bg-slate-200 dark:bg-slate-800"
+              >
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Contemporary novel cover with minimalist floral art"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHt5gF_7rxv4iTATCBUFlxqCX6AEQP0nOVeD61Jy-KDG6IkGxtDq8cyleO4Kp-Y7L-Wbf-7MwhDmarq55tEJ2pCXryBu6XV2tPJ1squ6tqa2ZyJWfg5y3O7cJZ7L_Ukny0tqoJktko5M_N2btR-K0PAX__jAppp1GJhOwcMr30At5ALuMQx6x3I_8Yq67WVWrU5iYAcASsRU3iW_0_N5AYikNW2G7Za1dCItUdworSUExQDyT785uWiq0jk1ga3kqo9SW9wXkbaD4B"
+                />
+                <button
+                  class="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-12 group-hover:translate-y-0 bg-white text-primary font-bold py-2 px-4 rounded-full shadow-lg transition-all duration-300 flex items-center gap-2 hover:bg-primary hover:text-white"
+                >
+                  <span class="material-symbols-outlined text-sm"
+                    >shopping_basket</span
+                  > Add
+                </button>
+              </div>
+              <div>
+                <h4
+                  class="font-bold text-lg leading-tight group-hover:text-primary transition-colors"
+                >
+                  Beautiful World
+                </h4>
+                <p class="text-sm text-slate-500 dark:text-slate-400">
+                  Sally Rooney
+                </p>
+                <p class="text-primary font-bold mt-1">$19.00</p>
+              </div>
+            </div>
+            <!-- Book Card 5 -->
+            <div class="group flex flex-col gap-3">
+              <div
+                class="relative rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-300 bg-slate-200 dark:bg-slate-800"
+              >
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Mystery novel cover with a silhouetted figure in a hallway"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiCuKemoDzpDImjVwYBnlAovYjBtduIhmwA13XC2a4BwJbfTiC7SpNg9stXOnpOptetADR4L99tFsyhdSyjqy0nIlI6lU8emTGEQKTv16jAhhJVRC9VQtPpG9ARAQnBKlIBkorwHjwvLT834AE82gHgiaGqeCYItbdylUPoqY1bCgTc1NvB0nn76sTv4ri04gLCynwdPc0qP_ktZSjzIsK-e76ZQCNVQHlGUhAM9IvfXl8nFbNsW_Wk_hNX14U2fXRPvU8lSgUH0hl"
+                />
+                <button
+                  class="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-12 group-hover:translate-y-0 bg-white text-primary font-bold py-2 px-4 rounded-full shadow-lg transition-all duration-300 flex items-center gap-2 hover:bg-primary hover:text-white"
+                >
+                  <span class="material-symbols-outlined text-sm"
+                    >shopping_basket</span
+                  > Add
+                </button>
+              </div>
+              <div>
+                <h4
+                  class="font-bold text-lg leading-tight group-hover:text-primary transition-colors"
+                >
+                  The Maid
+                </h4>
+                <p class="text-sm text-slate-500 dark:text-slate-400">
+                  Nita Prose
+                </p>
+                <p class="text-primary font-bold mt-1">$16.99</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Newsletter Section -->
+        <section
+          class="bg-primary/10 dark:bg-primary/5 rounded-2xl p-8 md:p-16 flex flex-col md:flex-row items-center justify-between gap-8 mb-16 border border-primary/20"
+        >
+          <div class="max-w-xl text-center md:text-left">
+            <h3 class="text-3xl font-bold mb-2">Join our Literary Club</h3>
+            <p class="text-slate-600 dark:text-slate-400 text-lg">
+              Subscribe to our newsletter for curated reading lists, author
+              interviews, and exclusive arrivals.
+            </p>
+          </div>
+          <div class="w-full max-w-md">
+            <form class="flex flex-col sm:flex-row gap-3">
+              <input
+                class="flex-1 rounded-lg border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:ring-primary focus:border-primary px-4 py-3"
+                placeholder="Enter your email"
+                type="email"
+              />
+              <button
+                class="bg-primary hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition-all whitespace-nowrap"
+                type="submit"
+              >
+                Subscribe
+              </button>
+            </form>
+            <p
+              class="text-xs text-slate-500 dark:text-slate-500 mt-3 text-center sm:text-left"
+            >
+              By joining, you agree to our Privacy Policy and Terms of Service.
+            </p>
+          </div>
+        </section>
+      </main>
+  	<Footer />
+</Layout>

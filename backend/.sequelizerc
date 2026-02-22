@@ -1,0 +1,11 @@
+const path = require('path');
+
+module.exports = {
+  // Ruta donde se creará el archivo de configuración de la BD
+  'config': path.resolve('src', 'config', 'config.js'), 
+  
+  // Rutas donde se crearán las carpetas principales
+  'models-path': path.resolve('src', 'models'),
+  'seeders-path': path.resolve('src', 'seeders'),
+  'migrations-path': path.resolve('src', 'migrations')
+};
