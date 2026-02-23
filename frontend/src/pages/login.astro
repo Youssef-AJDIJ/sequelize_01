@@ -29,7 +29,7 @@ import Layout from "../layouts/Layout.astro";
         </p>
       </div>
       <!-- Login Form -->
-      <form action="#" class="mt-8 space-y-6">
+      <form class="mt-8 space-y-6" id="login-form" >
         <div class="space-y-4">
           <div class="flex flex-col gap-2">
             <label
@@ -40,7 +40,6 @@ import Layout from "../layouts/Layout.astro";
               class="flex h-12 w-full rounded-lg border border-slate-200 dark:border-slate-800 bg-background-light dark:bg-slate-950 px-4 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-slate-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
               id="email"
               placeholder="name@example.com"
-              required=""
               type="email"
             />
           </div>
@@ -59,19 +58,20 @@ import Layout from "../layouts/Layout.astro";
                 class="flex h-12 w-full rounded-lg border border-slate-200 dark:border-slate-800 bg-background-light dark:bg-slate-950 px-4 py-2 text-sm ring-offset-background placeholder:text-slate-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                 id="password"
                 placeholder="••••••••"
-                required=""
                 type="password"
               />
               <button
                 class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
                 type="button"
               >
-                <span class="material-symbols-outlined text-xl">visibility</span
-                >
-              </button>
+              <span class="material-symbols-outlined text-xl">visibility</span
+              >
+            </button>
             </div>
           </div>
         </div>
+        <p id="showError" class="text-red-500"></p>
+
         <div class="flex items-center space-x-2">
           <input
             class="h-4 w-4 rounded border-slate-300 text-primary focus:ring-primary"
@@ -134,7 +134,7 @@ import Layout from "../layouts/Layout.astro";
       </div>
       <p class="mt-8 text-center text-sm text-slate-600 dark:text-slate-400">
         Don't have an account?
-        <a class="font-bold text-primary hover:underline ml-1" href="/signup"
+        <a class="font-bold text-primary hover:underline ml-1" href="#"
           >Create an account</a
         >
       </p>

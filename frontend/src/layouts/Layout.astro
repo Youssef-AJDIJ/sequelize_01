@@ -1,20 +1,16 @@
 ---
 import Header from "../components/Header.astro";
-import Footer from "../components/Footer.astro"
+import Footer from "../components/Footer.astro";
 import "../styles/global.css";
 import Head from "../components/Head.astro";
-import "../js/main.js"
 ---
 
 <!doctype html>
 <html lang="en">
- 
-    
- <Head />
+  <Head />
   <body>
-	<Header />
+    <Header />
     <slot />
-
+    <script src="../js/main.js"></script>
   </body>
 </html>
-
